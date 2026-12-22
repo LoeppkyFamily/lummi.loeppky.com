@@ -382,7 +382,7 @@ figure.wide img { background: #fff; border: 1px solid var(--line); }
 .marked .line { stroke: #ffd400; stroke-width: 10; }
 .marked .line.minor { stroke: #fff; }
 
-/* "On this page" contents for reference pages (Getting Here & Staying) */
+/* "On this page" contents for reference pages (Staying Here) */
 .contents {
   display: grid;
   gap: 1rem 1.5rem;

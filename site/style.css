@@ -91,3 +91,32 @@ li a:hover, li a:focus-visible {
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
+
+.directions {
+  max-width: 44rem;
+  line-height: 1.6;
+}
+
+.directions h2 { scroll-margin-top: 1rem; }
+
+.address {
+  font-family: Georgia, serif;
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.3rem;
+  background: #365b4e;
+  color: #fffcf4;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button:hover, .button:focus-visible {
+  background: #233833;
+  outline: 2px solid #365b4e;
+  outline-offset: 2px;
+}
