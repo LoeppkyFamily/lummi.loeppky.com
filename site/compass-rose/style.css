@@ -60,3 +60,9 @@ figcaption { font-size: 0.95rem; color: var(--muted); font-style: italic; margin
 
 /* Short notes that go with a set of steps */
 .note { border-left: 4px solid var(--accent); padding: 0.5rem 0.75rem; background: rgba(47, 111, 126, 0.08); border-radius: 4px; }
+
+/* Project cards on a Projects page: the whole card is the link */
+.project-card { display: block; margin: 0 0 1rem; padding: 1.25rem; border: 1px solid var(--rule); border-radius: 6px; color: var(--accent); text-decoration: none; }
+.project-card:hover, .project-card:focus-visible { border-color: var(--accent); }
+.project-card h2 { margin: 0 0 0.25rem; color: var(--ink); }
+.project-card p { margin: 0 0 0.5rem; }
