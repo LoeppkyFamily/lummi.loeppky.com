@@ -2,7 +2,7 @@
 
 **Searenity on Lummi** (Searenity): the Loeppky family home on Lummi Island, Washington, where Dave Loeppky lives. The name of the place, not of the website.
 
-**Compass Rose on Lummi** (Compass Rose): a Loeppky family beach house on Lummi Island, close to Searenity.
+**Compass Rose**: a Loeppky family beach house on Lummi Island, close to Searenity.
 
 **Migley**: the property adjoining Searenity, owned by Dave and Sharon. It shares a septic system with Searenity.
 
