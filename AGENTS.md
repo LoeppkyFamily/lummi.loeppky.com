@@ -25,7 +25,7 @@ Dave is comfortable with computers and has done a lot of coding in the past, but
 
 Use American spelling (neighbor, gray, favorite, center).
 
-The Compass Rose section is called "Compass Rose", not "Compass Rose on Lummi".
+The house sections are called "Searenity", "Compass Rose", and "Migley", without "on Lummi".
 
 Dave wants these written in full everywhere, including captions and `alt` text:
 

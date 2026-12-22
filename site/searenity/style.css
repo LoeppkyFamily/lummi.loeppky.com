@@ -210,15 +210,6 @@ h1, h2, h3 { font-family: var(--serif); font-weight: normal; line-height: 1.2; }
   line-height: 1.05;
 }
 
-.welcome h1 .on-lummi {
-  display: block;
-  color: var(--accent);
-  font-style: italic;
-  font-weight: normal;
-  font-size: 0.62em;
-  letter-spacing: 0.02em;
-}
-
 /* Divider under the title: a hand-drawn-style wave between two fading lines. */
 .welcome .wave {
   display: flex;

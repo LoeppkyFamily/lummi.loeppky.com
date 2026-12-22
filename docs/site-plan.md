@@ -7,6 +7,7 @@ What Dave wants lummi.loeppky.com to be. Update this as decisions are made.
 - One family site with a section for each house: Searenity, Compass Rose, and Migley. It brings together searenityonlummi.com and compassroseonlummi.com.
 - Family home page: an aerial photo of the shoreline (`originals/Lummi Properties.JPG`), a link to each house, and the directions for getting here. Dave moved the directions there from the Searenity section on 2026-12-22, and had the Google Maps link changed from Searenity to the intersection of North Nugent Road and West Shore Drive. The link itself uses Google's abbreviated road names, because the full names bring up a list of results instead of the intersection.
 - "Getting Here" appears only on the family home page. Dave had the references removed from the house sections on 2026-12-22, including the empty Compass Rose page.
+- Migley has a front page with a sunset photo (`originals/Migley.JPG`) and an Instructions page, like Compass Rose (Dave, 2026-12-22).
 - Compass Rose and Migley had no written plan of their own. The Searenity decisions below, including privacy, were made for Searenity. Follow the privacy ones as the cautious default for the other houses, and ask Dave before publishing anything about those houses that the decisions don't clearly cover.
 
 # Searenity section
@@ -15,7 +16,7 @@ Gathered by interviewing Dave for searenityonlummi.com and carried over from tha
 
 ## Scope
 
-- The site is about **Searenity on Lummi**, a property on Lummi Island, Washington, co-owned by Dave, his sisters Trish and Verna, and his wife Sharon.
+- The site is about **Searenity**, a property on Lummi Island, Washington, co-owned by Dave, his sisters Trish and Verna, and his wife Sharon.
 - The property is where friends and family gather: weekends, holidays, Thanksgiving, and many other occasions.
 - **Migley** is the adjoining property, owned by Dave and Sharon. The new septic system serves both Searenity and Migley (confirmed by Dave).
 - Planned sections:
