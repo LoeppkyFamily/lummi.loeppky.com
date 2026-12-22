@@ -5,7 +5,7 @@ What Dave wants lummi.loeppky.com to be. Update this as decisions are made.
 ## The combined site
 
 - One family site with a section for each house: Searenity, Compass Rose, and Migley. It brings together searenityonlummi.com and compassroseonlummi.com.
-- Family home page: an aerial photo of the shoreline (`originals/Lummi Properties.JPG`), a link to each house, and the directions for getting here. Dave moved the directions there from the Searenity section on 2026-12-22, and had the Google Maps link changed from Searenity to the intersection of North Nugent Road and West Shore Drive. The link itself uses Google's abbreviated road names, because the full names bring up a list of results instead of the intersection.
+- Family home page: an aerial photo of the shoreline (`originals/Lummi Properties.JPG`), a tab for each house, and the directions for getting here. Dave moved the directions there from the Searenity section on 2026-12-22, and had the Google Maps link changed from Searenity to the intersection of North Nugent Road and West Shore Drive. The link itself uses Google's abbreviated road names, because the full names bring up a list of results instead of the intersection.
 - "Getting Here" appears only on the family home page. Dave had the references removed from the house sections on 2026-12-22, including the empty Compass Rose page.
 - Migley has a front page with a sunset photo (`originals/Migley.JPG`) and an Instructions page, like Compass Rose (Dave, 2026-12-22).
 - Compass Rose and Migley had no written plan of their own. The Searenity decisions below, including privacy, were made for Searenity. Follow the privacy ones as the cautious default for the other houses, and ask Dave before publishing anything about those houses that the decisions don't clearly cover.
@@ -53,7 +53,7 @@ Gathered by interviewing Dave for searenityonlummi.com and carried over from tha
 
 ## Look and layout
 
-- **Decision (approved by Dave):** a welcoming home page with a big photo of Searenity, a short welcome line, and four large tiles that open their own pages. Project pages are told as scrolling photo stories, one photo and a few lines at a time, with videos along the way.
+- **Decision (approved by Dave):** a welcoming home page with a big photo of Searenity, a short welcome line, and tabs across the top for the other pages (these replaced four large tiles on 2026-12-22). Project pages are told as scrolling photo stories, one photo and a few lines at a time, with videos along the way.
 - Home page photo: `Searenity Home Page .heic` in the old Searenity project's `originals/` (lawn running down to the water, the big fir, the rock islet offshore).
 - Colours: keep the sand and sea blue-grey of the original placeholder page (Dave did not ask for a change; revisit if he does).
 - Works on phones first, since links will often arrive by text.
@@ -63,7 +63,7 @@ Gathered by interviewing Dave for searenityonlummi.com and carried over from tha
 
 | Page | File | Contents |
 | --- | --- | --- |
-| Home | `site/searenity/index.html` | Photo, welcome line, four tiles |
+| Home | `site/searenity/index.html` | Photos, welcome line; tabs across the top, as on every Searenity page |
 | Calendar | `site/searenity/calendar.html` | Short note and a button to the private Google Calendar |
 | Favorite Pictures | `site/searenity/pictures.html` | Gallery of Dave's picks from the shared album; how to add yours (ask Dave for the album link) |
 | Staying Here | `site/searenity/staying.html` | Lights and heat, water, WiFi and TV, garbage, leaving the place (directions are on the family home page) |

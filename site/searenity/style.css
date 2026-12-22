@@ -46,29 +46,49 @@ h1, h2, h3 { font-family: var(--serif); font-weight: normal; line-height: 1.2; }
 /* Header and footer, shared by every page */
 
 .site-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  max-width: 64rem;
-  margin: 0 auto;
-  padding: 1rem 16px;
+  padding: 1rem 16px 0;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--line);
+  text-align: center;
 }
 
 .site-name {
+  display: inline-block;
+  margin-bottom: 0.35rem;
   font-family: var(--serif);
-  font-size: 1.25rem;
+  font-size: 1.6rem;
+  line-height: 1.2;
   color: var(--ink);
   text-decoration: none;
 }
 
-.site-header nav a {
-  color: var(--muted);
-  text-decoration: none;
-  font-size: 0.95rem;
+/* Tabs across the top of every page. The current section is underlined. */
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.site-header nav a:hover { color: var(--accent); }
+.tabs a {
+  display: block;
+  padding: 0.6rem 0.85rem;
+  margin-bottom: -1px;
+  border-bottom: 3px solid transparent;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.tabs a:hover { color: var(--ink); }
+.tabs a[aria-current] { color: var(--ink); border-bottom-color: var(--accent); }
+
+@media (max-width: 480px) {
+  .tabs { gap: 0; }
+  .tabs a { padding: 0.6rem 0.5rem; font-size: 0.95rem; }
+}
 
 .site-footer {
   max-width: 64rem;
@@ -232,42 +252,6 @@ h1, h2, h3 { font-family: var(--serif); font-weight: normal; line-height: 1.2; }
 
 .welcome p { color: var(--muted); font-size: 1.2rem; margin: 0; }
 
-.tiles {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 14px;
-  max-width: 64rem;
-  margin: 2.5rem auto 0;
-  padding: 0 16px;
-  list-style: none;
-}
-
-@media (min-width: 560px) { .tiles { grid-template-columns: 1fr 1fr; } }
-@media (min-width: 960px) { .tiles { grid-template-columns: repeat(4, 1fr); } }
-
-.tile a {
-  display: flex;
-  flex-direction: column;
-  gap: 0.35rem;
-  height: 100%;
-  padding: 1.25rem 1.25rem 1.4rem;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  box-shadow: var(--shadow);
-  color: var(--ink);
-  text-decoration: none;
-  transition: transform 0.15s ease, border-color 0.15s ease;
-}
-
-.tile a:hover { transform: translateY(-2px); border-color: var(--accent); }
-
-.tile .icon { font-size: 1.6rem; line-height: 1; }
-
-.tile h2 { font-size: 1.35rem; margin: 0.4rem 0 0; }
-
-.tile p { margin: 0; color: var(--muted); font-size: 0.98rem; }
-
 /* Projects list */
 
 .cards { display: grid; gap: 14px; padding: 0; list-style: none; }
@@ -422,14 +406,3 @@ main.page h2[id] { scroll-margin-top: 1rem; }
   border-radius: 0 10px 10px 0;
 }
 .important p { margin: 0; }
-
-.all-houses {
-  padding: 0.65rem 1rem;
-  text-align: center;
-}
-
-.all-houses a {
-  color: inherit;
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
-}

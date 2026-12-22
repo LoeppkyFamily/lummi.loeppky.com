@@ -36,7 +36,7 @@ Dave wants these written in full everywhere, including captions and `alt` text:
 
 - Plain HTML and CSS in [site/](site/). Only that folder goes live, but the repo is public, so everything committed is visible on GitHub and stays in its history.
 - The family home page is `site/index.html` with `site/style.css`. Each house has its own folder: `site/searenity/`, `site/compass-rose/`, and `site/migley/`. Searenity and Compass Rose have their own stylesheets. Migley uses Compass Rose's, so a change to `site/compass-rose/style.css` affects both.
-- Every house page has an "All houses" link back to the family home page. Keep it on new pages.
+- Navigation is a row of tabs across the top of every page. On house pages the first tab is "All houses", back to the family home page. There are no shared templates, so when adding or renaming a page, update the tabs on every page of that house.
 - The family home page has the directions for getting to the island. Dave wants them only there: do not add "Getting Here" pages, links, or menu items to the house sections.
 - Keep links between pages and files relative, so they also work in a local preview.
 - Pages must work well on both phones and computers; people will often open the site from a link sent by text or email.
