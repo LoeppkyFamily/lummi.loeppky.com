@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Searenity on Lummi</title>
+  <meta name="description" content="A gathering place for family and friends on Lummi Island, Washington.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="all-houses"><a href="../">All houses</a></div>
+  <main>
+    <!-- Home page slideshow: each photo shows for 4 seconds, then fades to the next.
+         "pano" slides fill the frame on phones and show in full on wider screens;
+         "tall" slides always show in full, with a blurred copy filling the sides. -->
+    <div class="hero hero-home">
+      <div class="slideshow" role="group" aria-label="Photos of Searenity">
+        <figure class="slide pano active">
+          <img class="backdrop" src="images/searenity-home-panorama.jpg" alt="" aria-hidden="true">
+          <img class="photo" src="images/searenity-home-panorama.jpg" width="2000" height="465"
+               alt="Panorama of Searenity at sunset: a lawn with red Adirondack chairs and tall fir trees running down to the water, an orange sky over the sea and a distant island, and the house's deck on the right.">
+        </figure>
+        <figure class="slide tall">
+          <img class="backdrop" src="images/home-searenity-sunset.jpg" alt="" aria-hidden="true">
+          <img class="photo" src="images/home-searenity-sunset.jpg" width="1500" height="2000"
+               alt="Four Adirondack chairs on the shore facing a red-orange sunset, with the sun setting behind distant mountains and a rock in the water.">
+        </figure>
+        <figure class="slide tall">
+          <img class="backdrop" src="images/home-tree-sunset.jpg" alt="" aria-hidden="true">
+          <img class="photo" src="images/home-tree-sunset.jpg" width="1500" height="2000"
+               alt="A tall fir tree silhouetted against the setting sun above calm water, at the edge of the lawn.">
+        </figure>
+        <figure class="slide tall">
+          <img class="backdrop" src="images/home-seal-rock-sunset.jpg" alt="" aria-hidden="true">
+          <img class="photo" src="images/home-seal-rock-sunset.jpg" width="1500" height="2000"
+               alt="The sun setting on the horizon behind a low rock in the sea, under layered orange and gray clouds.">
+        </figure>
+      </div>
+    </div>
+
+    <section class="welcome">
+      <h1>Searenity <span class="on-lummi">on Lummi</span></h1>
+      <div class="wave" aria-hidden="true">
+        <svg viewBox="0 0 120 16" width="120" height="16" focusable="false">
+          <path d="M2 8 Q 12 1, 22 8 T 42 8 T 62 8 T 82 8 T 102 8 T 118 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <p>A gathering place for family and friends on Lummi Island, Washington.</p>
+    </section>
+
+    <ul class="tiles">
+      <li class="tile">
+        <a href="calendar.html">
+          <span class="icon" aria-hidden="true">📅</span>
+          <h2>Calendar</h2>
+          <p>See who's coming and when.</p>
+        </a>
+      </li>
+      <li class="tile">
+        <a href="pictures.html">
+          <span class="icon" aria-hidden="true">📷</span>
+          <h2>Favorite Pictures</h2>
+          <p>Moments at Searenity, shared by all of us.</p>
+        </a>
+      </li>
+      <li class="tile">
+        <a href="staying.html">
+          <span class="icon" aria-hidden="true">🧭</span>
+          <h2>Getting Here &amp; Staying</h2>
+          <p>Directions, WiFi and TV, lights and heat, garbage, and closing up.</p>
+        </a>
+      </li>
+      <li class="tile">
+        <a href="projects.html">
+          <span class="icon" aria-hidden="true">🔨</span>
+          <h2>Projects</h2>
+          <p>The work that keeps the place going: the new septic system, the new fence, and more to come.</p>
+        </a>
+      </li>
+    </ul>
+  </main>
+
+  <footer class="site-footer">Published by Loeppky</footer>
+
+  <script>
+    // Cycle the home page photos every 4 seconds. Skipped for visitors who
+    // have asked their device to reduce motion; they see the first photo.
+    (function () {
+      var slides = document.querySelectorAll('.slideshow .slide');
+      if (slides.length < 2 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var current = 0;
+      setInterval(function () {
+        if (document.hidden) return;
+        slides[current].classList.remove('active');
+        current = (current + 1) % slides.length;
+        slides[current].classList.add('active');
+      }, 4000);
+    })();
+  </script>
+</body>
+</html>

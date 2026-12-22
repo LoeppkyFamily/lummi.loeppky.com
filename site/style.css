@@ -1,0 +1,93 @@
+:root {
+  color-scheme: light;
+  background: #f6f4ec;
+  color: #233833;
+  font-family: system-ui, sans-serif;
+}
+
+body { margin: 0; }
+
+main {
+  max-width: 72rem;
+  margin: auto;
+  padding: clamp(1.25rem, 4vw, 4rem);
+}
+
+header {
+  padding: 0.75rem 0 clamp(1.25rem, 4vw, 3rem);
+}
+
+.family, .location { color: #435b51; }
+
+.family {
+  margin: 0 0 0.5rem;
+  letter-spacing: 0.16em;
+  font-size: 0.8rem;
+  font-weight: 650;
+  text-transform: uppercase;
+}
+
+h1, h2, .name {
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(3rem, 10vw, 7rem);
+  line-height: 1;
+  letter-spacing: -0.055em;
+}
+
+.location { margin: 0.75rem 0 0; }
+
+.island { margin: 0; }
+
+.island img {
+  display: block;
+  width: 100%;
+  height: clamp(14rem, 30vw, 23rem);
+  object-fit: cover;
+  border-radius: 0.3rem;
+}
+
+h2 {
+  margin: 2.25rem 0 0.85rem;
+  font-size: 1.6rem;
+}
+
+ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 0.75rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+li a {
+  box-sizing: border-box;
+  display: grid;
+  align-content: start;
+  gap: 0.45rem;
+  height: 100%;
+  padding: 1.15rem 1.25rem;
+  border: 1px solid #bfcbc1;
+  border-radius: 0.3rem;
+  background: #fffcf4;
+  color: inherit;
+  text-decoration: none;
+  line-height: 1.45;
+}
+
+li a:hover, li a:focus-visible {
+  background: #e8eee4;
+  outline: 2px solid #365b4e;
+  outline-offset: 2px;
+}
+
+.name {
+  font-size: 1.45rem;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
