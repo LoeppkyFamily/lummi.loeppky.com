@@ -5,7 +5,7 @@ What Dave wants lummi.loeppky.com to be. Update this as decisions are made.
 ## The combined site
 
 - One family site with a section for each house: Searenity, Compass Rose, and Migley. It brings together searenityonlummi.com and compassroseonlummi.com.
-- Family home page: an aerial photo of the shoreline (`originals/Lummi Properties.JPG`), a link to each house, and the directions for getting here. Dave moved the directions there from the Searenity section on 2026-12-22.
+- Family home page: an aerial photo of the shoreline (`originals/Lummi Properties.JPG`), a link to each house, and the directions for getting here. Dave moved the directions there from the Searenity section on 2026-12-22, and had the Google Maps link changed from Searenity to the intersection of North Nugent Road and West Shore Drive. The link itself uses Google's abbreviated road names, because the full names bring up a list of results instead of the intersection.
 - Compass Rose and Migley had no written plan of their own. The Searenity decisions below, including privacy, were made for Searenity. Follow the privacy ones as the cautious default for the other houses, and ask Dave before publishing anything about those houses that the decisions don't clearly cover.
 
 # Searenity section
@@ -41,7 +41,7 @@ Gathered by interviewing Dave for searenityonlummi.com and carried over from tha
 - WiFi and TV instructions (added 2026-11-19 from Dave's "Searenity WiFi and TV Instructions" document). The Wi-Fi password is left off: the page says to ask Dave, and the attached PDF copy has the password covered with "ask Dave".
 - How to leave the place (closing-up checklist).
 - Keep off the public site: door or lockbox codes, Wi-Fi passwords, alarm details.
-- **Map decision (changed by Dave, 2026-11-19):** the Getting here section (now on the family home page) shows the house's street address and links to Google Maps pinned on the house. Dave decided he is OK with the location being public. (The earlier plan was a ferry-only map with no address.)
+- **Map decision (changed by Dave, 2026-11-19):** the Getting here section (now on the family home page) shows the house's street address and linked to Google Maps pinned on the house (the link changed on 2026-12-22, see above). Dave decided he is OK with the location being public. (The earlier plan was a ferry-only map with no address.)
 
 ## Favorite pictures
 
