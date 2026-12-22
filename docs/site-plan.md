@@ -66,7 +66,7 @@ Gathered by interviewing Dave for searenityonlummi.com and carried over from tha
 | Home | `site/searenity/index.html` | Photos, welcome line; tabs across the top, as on every Searenity page |
 | Calendar | `site/searenity/calendar.html` | Short note and a button to the private Google Calendar |
 | Favorite Pictures | `site/searenity/pictures.html` | Gallery of Dave's picks from the shared album; how to add yours (ask Dave for the album link) |
-| Staying Here | `site/searenity/staying.html` | Lights and heat, water, WiFi and TV, garbage, leaving the place (directions are on the family home page) |
+| Instructions | `site/searenity/staying.html` | Lights and heat, water, WiFi and TV, garbage, leaving the place (directions are on the family home page) |
 | Projects | `site/searenity/projects.html` | One card per project: septic first, fence and beach trail later |
 | Septic project | `site/searenity/projects/septic.html` | Scrolling photo story from the PDF, photos, and videos (once the material arrives) |
 
