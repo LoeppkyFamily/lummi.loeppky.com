@@ -35,7 +35,7 @@ Dave wants these written in full everywhere, including captions and `alt` text:
 - Plain HTML and CSS in [site/](site/). Only that folder goes live, but the repo is public, so everything committed is visible on GitHub and stays in its history.
 - The family home page is `site/index.html` with `site/style.css`. Each house has its own folder: `site/searenity/`, `site/compass-rose/`, and `site/migley/`. Searenity and Compass Rose have their own stylesheets. Migley uses Compass Rose's, so a change to `site/compass-rose/style.css` affects both.
 - Every house page has an "All houses" link back to the family home page. Keep it on new pages.
-- The family home page has the directions for getting to the island. House pages link to them (`../#getting-here`) rather than repeating them.
+- The family home page has the directions for getting to the island. Dave wants them only there: do not add "Getting Here" pages, links, or menu items to the house sections.
 - Keep links between pages and files relative, so they also work in a local preview.
 - Pages must work well on both phones and computers; people will often open the site from a link sent by text or email.
 - A build step (a static site generator, image processing, templates for shared headers) is fine when it clearly helps. Propose it to Dave with the reason first. Choose tools that run on GitHub Actions without secrets, update the workflow to build before the upload step, keep the checks running on the built output, and document the build and preview commands in this file.

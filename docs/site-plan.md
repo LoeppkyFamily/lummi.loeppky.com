@@ -6,6 +6,7 @@ What Dave wants lummi.loeppky.com to be. Update this as decisions are made.
 
 - One family site with a section for each house: Searenity, Compass Rose, and Migley. It brings together searenityonlummi.com and compassroseonlummi.com.
 - Family home page: an aerial photo of the shoreline (`originals/Lummi Properties.JPG`), a link to each house, and the directions for getting here. Dave moved the directions there from the Searenity section on 2026-12-22, and had the Google Maps link changed from Searenity to the intersection of North Nugent Road and West Shore Drive. The link itself uses Google's abbreviated road names, because the full names bring up a list of results instead of the intersection.
+- "Getting Here" appears only on the family home page. Dave had the references removed from the house sections on 2026-12-22, including the empty Compass Rose page.
 - Compass Rose and Migley had no written plan of their own. The Searenity decisions below, including privacy, were made for Searenity. Follow the privacy ones as the cautious default for the other houses, and ask Dave before publishing anything about those houses that the decisions don't clearly cover.
 
 # Searenity section
