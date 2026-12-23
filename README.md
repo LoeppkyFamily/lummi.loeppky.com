@@ -23,4 +23,4 @@ To replace the homepage photo, add the new image to `site/images/` and update th
 
 The site publishes through GitHub Actions in **Settings → Pages**. The intended public address is [lummi.loeppky.com](https://lummi.loeppky.com/). Its Route 53 record is a CNAME from `lummi.loeppky.com` to `loeppkyfamily.github.io`.
 
-Compass Rose and Migley were imported from [BigLep/compassroseonlummi.com](https://github.com/BigLep/compassroseonlummi.com). Searenity was imported from [BigLep/searenityonlummi.com](https://github.com/BigLep/searenityonlummi.com).
+The house sections were imported from two older sites, now archived: [BigLep/compassroseonlummi.com](https://github.com/BigLep/compassroseonlummi.com) and [BigLep/searenityonlummi.com](https://github.com/BigLep/searenityonlummi.com).

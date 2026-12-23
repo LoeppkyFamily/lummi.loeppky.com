@@ -1,6 +1,6 @@
 # Loeppky Family on Lummi Island website
 
-This repo is the website at https://lummi.loeppky.com. It covers three family places on Lummi Island, Washington: Searenity, Compass Rose, and Migley. It replaces two separate sites, whose pages were imported here in December 2026: [searenityonlummi.com](https://github.com/BigLep/searenityonlummi.com) and [compassroseonlummi.com](https://github.com/BigLep/compassroseonlummi.com). Dave Loeppky ([davidloeppky](https://github.com/davidloeppky) on GitHub) writes the content.
+This repo is the website at https://lummi.loeppky.com. It covers three family places on Lummi Island, Washington: Searenity, Compass Rose, and Migley. Dave Loeppky ([davidloeppky](https://github.com/davidloeppky) on GitHub) writes the content.
 
 Read [docs/site-plan.md](docs/site-plan.md) for the agreed plan and privacy decisions before changing content. Terms are defined in [CONTEXT.md](CONTEXT.md). [README.md](README.md) describes the page layout and hosting.
 
@@ -9,7 +9,7 @@ These instructions are for any coding agent (Claude Code, Codex, or others). [CL
 ## Which kind of session this is
 
 - **Dave's session** (the usual case): Dave is building the site. Everything below applies. Do not touch DNS, AWS, or GitHub settings; if something there seems wrong, tell Dave to contact Steve. Change the publish workflow ([.github/workflows/pages.yml](.github/workflows/pages.yml)) only when adding a build step (see [How the site is built](#how-the-site-is-built)).
-- **Maintainer session** (someone other than Dave doing infrastructure work): see the Hosting section of [README.md](README.md), and keep it accurate when anything changes. The old sites' domains are documented in `docs/setup.md` in their own repos.
+- **Maintainer session** (someone other than Dave doing infrastructure work): see the Hosting section of [README.md](README.md), and keep it accurate when anything changes.
 
 ## Who you are working with
 
@@ -73,7 +73,6 @@ Publishing means `git push` to `main`. GitHub then checks the site and publishes
 - Other family members can also change this repo, so run `git pull --rebase` before starting work and again before pushing.
 - After pushing, watch the publish with `gh run watch` and tell Dave when it is live, or explain any failure. The checks fail if the HTML or CSS has errors, an image still has metadata, or a file is over 25 MB. The HTML and CSS check is stricter than browsers are: for example, `paint-order` was moved from the Searenity stylesheet to an attribute on the SVG text during the import, apparently for this reason, so leave it there.
 - Never force push, rewrite history, or delete branches. If git gets into a state you do not understand, stop and have Dave contact Steve.
-- Publishing here does not change the old sites, which are still live. Make content changes here, not there, unless Dave asks.
 
 ## Setup on a new Mac
 
